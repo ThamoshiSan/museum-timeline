@@ -11,7 +11,7 @@ import { eras, items } from "../data/items";
 // y = one horizontal lane per era (lesson)
 // ---------------------------------------------------------------
 const PAD = 300;
-const WORLD_W = 8800;
+const WORLD_W = 9400;
 const WORLD_H = 900;
 const LANE_TOP = 140;
 const LANE_GAP = 150;
@@ -20,7 +20,7 @@ const LANE_GAP = 150;
 const timeScale = d3
   .scaleLinear()
   .domain([-38000, -8000, -1500, -500, 200, 1100])
-  .range([0, 1800, 2600, 3800, 6600, 8200])
+  .range([0, 1800, 2600, 3800, 6600, 8600])
   .clamp(true);
 const px = (year) => timeScale(year) + PAD;
 

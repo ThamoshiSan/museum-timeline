@@ -118,6 +118,7 @@ export const items = [
     nameSi: "පළමුවන විජයබාහු රජ",
     year: 1055,
     yearLabel: "1055 - 1110 AD",
+    verify: true, // the book says 1055 in lesson 3 but 1070 in section 4.1
     summary:
       "A great ruler of the Polonnaruwa era who restored the unity and administration of the country after a period of foreign rule.",
     model: "Royal edict / ola-leaf manuscript",
@@ -240,5 +241,98 @@ export const items = [
     summary:
       "An inscription of King Udaya III at Buddhannehela in Anuradhapura forbade cutting trees in forests. Other inscriptions protected highland forests, wildlife and soil, showing that caring for the environment is an old tradition.",
     model: "Inscription pillar",
+  },
+
+  // ---------- Added from lesson 3, 4 and 6.2 ----------
+  {
+    id: "bhatikabhaya",
+    era: "political-power",
+    name: "King Bhatikabhaya",
+    nameSi: "භාතිකාභය රජ",
+    year: -8,
+    yearLabel: "23 BC - 7 AD",
+    summary:
+      "According to the Mahawamsa he sent ambassadors to 'Romanuka Desha', which means Rome, to fetch glass pebbles for a ceremony at the Ruwanweli Seya. It is an early sign of Sri Lanka's long-distance foreign relations.",
+    model: "Ambassador's ship / glass pebbles",
+  },
+  {
+    id: "gajabahu1",
+    era: "political-power",
+    name: "King Gajabahu I",
+    nameSi: "ගජබාහු රජ",
+    year: 125,
+    yearLabel: "114 - 136 AD",
+    summary:
+      "South Indian inscriptions say he travelled to the Chera state to attend the opening of a Pattini Devala, probably to strengthen friendship between the two kingdoms. His inscription at Sithulpawwa also mentions a high court whose fines were given to the temple's monks.",
+    model: "Inscription slab",
+  },
+  {
+    id: "vallipuram",
+    era: "ancient-society",
+    name: "Vallipuram Gold Plate",
+    nameSi: "වල්ලිපුරම් රන් පත",
+    year: 70,
+    yearLabel: "Reign of King Vasabha",
+    verify: true,
+    summary:
+      "A gold plate from the time of King Vasabha records that a minister named Rishigiri, who governed Nagadeepa, built a temple called Piyangukatissa there. It shows how the capital appointed officers to rule far-away regions.",
+    model: "Engraved gold plate",
+  },
+  {
+    id: "hospitals",
+    era: "ancient-society",
+    name: "Ancient Hospitals",
+    nameSi: "පුරාණ රෝහල්",
+    year: 370,
+    yearLabel: "2nd century BC onwards; Buddhadasa 340 - 368 AD",
+    summary:
+      "Inscriptions from the 2nd century BC mention doctors called Veja. Later kings built hospitals: Buddhadasa worked hard on them, Upatissa I (365 - 406 AD) built halls for pregnant women called Paswantinama Sala, and Kashyapa IV (898 - 914 AD) built a special hospital when a dangerous fever spread near Anuradhapura.",
+    model: "Hospital hall with herbal pots",
+  },
+  {
+    id: "chena",
+    era: "ancient-society",
+    name: "Chena Cultivation",
+    nameSi: "හේන් ගොවිතැන",
+    year: -800,
+    yearLabel: "Ancient period (the older farming method)",
+    verify: true,
+    summary:
+      "Villagers cleared a patch of jungle, burned it once dry and grew grains and vegetables such as kurakkan, green gram, millet, brinjal and pumpkin. They avoided cutting big trees and shouted to chase animals away before lighting the fire. Sugar cane and cotton grew so well that the country made its own jaggery and cloth; the book says sugar was not imported until the 16th century.",
+    model: "Chena plot with crop plants",
+  },
+  {
+    id: "hopitigama",
+    era: "ancient-society",
+    name: "Hopitigama Market",
+    nameSi: "හෝපිටිගම වෙළඳපොළ",
+    year: 900,
+    yearLabel: "Soraborawewa inscription (c. 10th century)",
+    verify: true,
+    summary:
+      "The Soraborawewa inscription lists the king's rules for a market at Hopitigama. Tax was charged on carts coming into the market but not on those passing by, betel had to be sold under a covered hut, and trading on poya days was fined: offenders had to supply lamp oil to the Mahiyangana temple.",
+    model: "Market stall with cart",
+  },
+  {
+    id: "tax-laws",
+    era: "living-knowledge",
+    name: "Tax Laws and Godawaya",
+    nameSi: "බදු නීති",
+    year: 50,
+    yearLabel: "1st - 2nd century AD inscriptions",
+    summary:
+      "Early inscriptions set out rules for irrigation and for taxes on state land, with one sixth of the harvest paid to the government. Named taxes included Dakapathi (for tank water), Bojakapathi (for farming royal land) and one for fishing in water courses. A 1st-century inscription at Godawaya shows that customs fees from a fort were given to a temple.",
+    model: "Inscription stone",
+  },
+  {
+    id: "wadala-sabhawa",
+    era: "living-knowledge",
+    name: "Wadala & Sabhawa",
+    nameSi: "වාඩල සහ සභාව",
+    year: 810,
+    yearLabel: "9th century AD inscriptions",
+    summary:
+      "Inscriptions of the 9th-century Manawamma kings use the word Wadala for the king's court that made laws and Sabhawa for the council that acted as the judiciary. Security officers called Mekapper enforced the laws, which points to a methodical system of justice.",
+    model: "Council hall / seal",
   },
 ];
