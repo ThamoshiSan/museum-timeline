@@ -1,9 +1,12 @@
-import Timeline from "./Timeline";
+import Atlas from "./Atlas";
 
 export default function Home() {
   return (
     <>
-      <main className="flex min-h-screen flex-col items-center justify-center bg-black px-6 text-center text-white">
+      <main
+        id="top"
+        className="flex min-h-screen flex-col items-center justify-center bg-black px-6 text-center text-white"
+      >
         <p className="text-sm tracking-[0.4em] text-amber-200/70">
           NATIONAL MUSEUM · COLOMBO
         </p>
@@ -25,7 +28,7 @@ export default function Home() {
         </a>
       </main>
 
-      <Timeline />
+      <Atlas />
     </>
   );
 }
